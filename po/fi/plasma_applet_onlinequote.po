@@ -1,13 +1,13 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the alkimia package.
-# Tommi Nieminen <translator@legisign.org>, 2024.
+# SPDX-FileCopyrightText: 2024, 2026 Tommi Nieminen <translator@legisign.org>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: alkimia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-12-11 21:10+0200\n"
+"PO-Revision-Date: 2026-11-18 20:24+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 22.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, ConfigWidget)
 #: configwidget.ui:14
@@ -39,7 +39,7 @@ msgstr "Aikaväli [min]"
 #: configwidget.ui:42
 #, kde-format
 msgid "Online Quote"
-msgstr ""
+msgstr "Verkkonoteeraus"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: configwidget.ui:65

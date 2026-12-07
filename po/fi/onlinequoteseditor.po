@@ -1,13 +1,13 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the alkimia package.
-# Tommi Nieminen <translator@legisign.org>, 2024.
+# SPDX-FileCopyrightText: 2024, 2026 Tommi Nieminen <translator@legisign.org>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: alkimia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-12-11 21:10+0200\n"
+"PO-Revision-Date: 2026-11-18 20:26+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 22.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -30,7 +30,7 @@ msgstr "translator@legisign.org"
 #: main.cpp:60
 #, kde-format
 msgid "&About %1"
-msgstr ""
+msgstr "%1 – t&ietoa"
 
 #: mainwindow.cpp:90
 #, kde-format
@@ -45,7 +45,7 @@ msgstr "Profiilin tiedot"
 #: mainwindow.cpp:100
 #, kde-format
 msgid "Online quotes"
-msgstr ""
+msgstr "Verkkonoteeraukset"
 
 #: mainwindow.cpp:105
 #, kde-format
@@ -55,7 +55,7 @@ msgstr "Virheenpaikannus"
 #: mainwindow.cpp:110
 #, kde-format
 msgid "Quote details"
-msgstr ""
+msgstr "Noteeraustiedot"
 
 #: mainwindow.cpp:119
 #, kde-format
@@ -65,13 +65,13 @@ msgstr "Selain"
 #: mainwindow.cpp:174
 #, kde-format
 msgid "Update for '%1' available in profile '%2'"
-msgstr ""
+msgstr "Päivitä ”%1”, käytettävissä profiilissa ”%2”"
 
 #. i18n: ectx: property (windowTitle), widget (QMainWindow, MainWindow)
 #: mainwindow.ui:14
 #, kde-format
 msgid "Online Quotes Editor"
-msgstr ""
+msgstr "Verkkonoteerausmuokkain"
 
 #. i18n: ectx: property (title), widget (QMenu, menuFile)
 #: mainwindow.ui:30
