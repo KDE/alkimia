@@ -14,6 +14,7 @@
   <name xml:lang="eo">Redaktilo por enretaj akcioprezoj</name>
   <name xml:lang="es">Editor de cotizaciones en línea</name>
   <name xml:lang="eu">Lerroko kotizazioen editorea</name>
+  <name xml:lang="fi">Verkkonoteerausmuokkain</name>
   <name xml:lang="fr">Éditeur de cotations en ligne</name>
   <name xml:lang="gl">Editor de cotizacións de Internet</name>
   <name xml:lang="he">עורך הצעות מחיר מקוונות</name>
@@ -47,6 +48,7 @@
   <summary xml:lang="eo">Redaktilo por enretaj akcioprezoj uzata de financaj aplikaĵoj</summary>
   <summary xml:lang="es">Editor de cotizaciones de precios en línea usado por aplicaciones de finanzas</summary>
   <summary xml:lang="eu">Finantza-aplikazioek lerroko prezioen kotizazioetarako erabilitako editorea</summary>
+  <summary xml:lang="fi">Muokkain taloussovellusten käyttämille verkon hintanoteerauksille</summary>
   <summary xml:lang="fr">Éditeur pour les cotations en ligne utilisées par les applications financières</summary>
   <summary xml:lang="gl">Editor de cotizacións de Internet usado por aplicacións financeiras</summary>
   <summary xml:lang="he">עורך הצעות מחיר מקוונות שיישומים כלכליים משתמשים בהן</summary>
