@@ -45,11 +45,15 @@ public:
     bool downloadUrlWithJavaScriptEngine(const QUrl &url);
     AlkWebPage *m_webPage{nullptr};
     bool m_webPageCreated{false};
+    QTimer m_loadTimer;
 
     Private(AlkDownloadEngine *p, QObject *parent)
         : QObject(parent)
         , m_p(p)
-    {}
+    {
+        m_loadTimer.setSingleShot(true);
+        connect(&m_loadTimer, &QTimer::timeout, this, &Private::slotLoadTimeout);
+    }
 
     ~Private()
     {
@@ -74,9 +78,11 @@ void AlkDownloadEngine::Private::slotLoadStarted()
 
 void AlkDownloadEngine::Private::slotLoadTimeout()
 {
+    if (!m_eventLoop)
+        return;
+
     Q_EMIT m_p->timeout(m_url);
-    if (m_eventLoop)
-        m_eventLoop->exit(Result::TimeoutError);
+    m_eventLoop->exit(Result::TimeoutError);
 }
 
 void AlkDownloadEngine::Private::slotLoadRedirectedTo(const QUrl &url)
@@ -129,11 +135,13 @@ bool AlkDownloadEngine::Private::downloadUrlQt(const QUrl &url)
     Q_EMIT m_p->started(m_url);
 
     if (m_timeout != -1)
-        QTimer::singleShot(m_timeout, this, SLOT(slotLoadTimeout()));
+        m_loadTimer.start(m_timeout);
 
     Result result = static_cast<Result>(m_eventLoop->exec(QEventLoop::ExcludeUserInputEvents));
     delete m_eventLoop;
     m_eventLoop = nullptr;
+    m_loadTimer.stop();
+
     if (result == Result::Redirect) {
         QNetworkRequest req;
         req.setUrl(m_url);
@@ -147,11 +155,12 @@ bool AlkDownloadEngine::Private::downloadUrlQt(const QUrl &url)
         Q_EMIT m_p->started(m_url);
 
         if (m_timeout != -1)
-            QTimer::singleShot(m_timeout, this, SLOT(slotLoadTimeout()));
+            m_loadTimer.start(m_timeout);
 
         result = static_cast<Result>(m_eventLoop->exec(QEventLoop::ExcludeUserInputEvents));
         delete m_eventLoop;
         m_eventLoop = nullptr;
+        m_loadTimer.stop();
     }
     return result == Result::NoError;
 }
@@ -187,7 +196,7 @@ bool AlkDownloadEngine::Private::downloadUrlWithJavaScriptEngine(const QUrl &url
     int saveTimeout = m_webPage->timeout();
     if (m_timeout != -1) {
         m_webPage->setTimeout(m_timeout);
-        QTimer::singleShot(m_timeout, this, SLOT(slotLoadTimeout()));
+        m_loadTimer.start(m_timeout);
     }
 
     m_url = url;
@@ -195,6 +204,7 @@ bool AlkDownloadEngine::Private::downloadUrlWithJavaScriptEngine(const QUrl &url
     Result result = static_cast<Result>(m_eventLoop->exec());
     delete m_eventLoop;
     m_eventLoop = nullptr;
+    m_loadTimer.stop();
 
     if (m_timeout != -1)
         m_webPage->setTimeout(saveTimeout);
