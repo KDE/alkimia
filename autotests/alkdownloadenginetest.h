@@ -23,6 +23,7 @@ public:
 private Q_SLOTS:
     void testDownloadEngineError();
     void testDownloadEngineFinished();
+    void testDownloadEngineFinishedTimeout();
     void testDownloadEngineRedirected();
     void testDownloadEngineTimeout();
 };

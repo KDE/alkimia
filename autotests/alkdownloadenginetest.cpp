@@ -139,6 +139,24 @@ void testDownloadFinished(const QString &url, AlkDownloadEngine::Type type)
     QVERIFY(!receiver.gotTimeout);
 }
 
+// Regression test for a timeout timer firing after a successful download.
+void testDownloadFinishedTimeout(const QString &url, AlkDownloadEngine::Type type)
+{
+    constexpr int timeout = 5000;
+    QPointer<AlkDownloadEngine> engine = new AlkDownloadEngine;
+    engine->setTimeout(timeout);
+    TestReceiver receiver(engine);
+
+    QVERIFY(engine->downloadUrl(url, type));
+    QVERIFY(receiver.gotFinished);
+    QVERIFY(!receiver.gotTimeout);
+
+    // Process events beyond the configured timeout. A completed request must
+    // not emit a delayed timeout signal.
+    QTest::qWait(timeout + 500);
+    QVERIFY(!receiver.gotTimeout);
+}
+
 void testDownloadRedirected(const QString &url, AlkDownloadEngine::Type type)
 {
     QPointer<AlkDownloadEngine> engine = new AlkDownloadEngine;
@@ -196,6 +214,19 @@ void AlkDownloadEngineTest::testDownloadEngineFinished()
     testDownloadFinished(m_url, AlkDownloadEngine::WebEngine);
 #else
     testDownloadFinished(m_url, AlkDownloadEngine::DefaultEngine);
+#endif
+}
+
+void AlkDownloadEngineTest::testDownloadEngineFinishedTimeout()
+{
+#if defined(USE_QTNETWORK)
+    testDownloadFinishedTimeout(m_url, AlkDownloadEngine::QtEngine);
+#elif defined(USE_WEBKIT)
+    testDownloadFinishedTimeout(m_url, AlkDownloadEngine::WebKitEngine);
+#elif defined(USE_WEBENGINE)
+    testDownloadFinishedTimeout(m_url, AlkDownloadEngine::WebEngine);
+#else
+    testDownloadFinishedTimeout(m_url, AlkDownloadEngine::DefaultEngine);
 #endif
 }
 
