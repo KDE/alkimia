@@ -161,10 +161,14 @@ public:
         QTextStream in(&file);
         while (!in.atEnd()) {
             QString line = in.readLine();
+            if (line.trimmed().isEmpty() || line.startsWith(QLatin1Char('#')))
+                continue;
             int index = line.indexOf("=");
-            if (index == -1)
-                return false;
-            QString key = line.left(index);
+            if (index == -1) {
+                alkDebug() << "ignoring invalid line in" << file.fileName() << line;
+                continue;
+            }
+            QString key = line.left(index).trimmed();
             QString value = line.mid(index+1);
             if (key == "url")
                 m_url = value;
