@@ -1,14 +1,13 @@
-# Copyright (C) 2023 This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the alkimia package.
 #
-# SPDX-FileCopyrightText: 2020, 2021, 2022, 2023, 2024, 2025, 2026 Giovanni Sora <g.sora@tiscali.it>
-# giovanni <g.sora@tiscali.it>, 2024.
+# SPDX-FileCopyrightText: 2020, 2021, 2022, 2023, 2026 Giovanni Sora <g.sora@tiscali.it>
 msgid ""
 msgstr ""
 "Project-Id-Version: alkimia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-09-21 12:14+0200\n"
+"POT-Creation-Date: 2026-12-23 04:28+0000\n"
+"PO-Revision-Date: 2026-03-18 11:03+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -16,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 23.08.5\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -32,43 +31,43 @@ msgstr "g.sora@tiscali.it"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format string '%1'"
-msgstr "Catena deformato invalide '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:42
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format character '%1'"
-msgstr "Character de formato  invalide '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:45
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid date '%1'"
-msgstr "Data invalide '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:48
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid day entry: %1"
-msgstr "Entrata de die invalide: %1"
+msgstr ""
 
 #: alkdateformat.cpp:51
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid month entry: %1"
-msgstr "Entrata de mense invalide: %1"
+msgstr ""
 
 #: alkdateformat.cpp:54
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid year entry: %1"
-msgstr "Entrata de anno invalide: %1"
+msgstr ""
 
 #: alkdateformat.cpp:57
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Length of year (%1) does not match expected length (%2)."
-msgstr "Longitude deanno (%1) noncorresponde allongitude expectate (%2)."
+msgstr ""
 
 #: alkonlinequote_p.cpp:165
 #, kde-format
@@ -93,7 +92,7 @@ msgstr "Incapace de reportar url per %1"
 #: alkonlinequote_p.cpp:285 alkonlinequote_p.cpp:287
 #, kde-format
 msgid "The URL has been redirected; check an update of the online quote URL"
-msgstr "Le URL ha essite  deviate,verifica un evalutation in linea de URL"
+msgstr "Le URL ha essite  deviate,verifica un citation in linea de URL"
 
 #: alkonlinequote_p.cpp:311
 #, kde-format
@@ -245,7 +244,7 @@ msgstr "Intervallo de tempore excedeva a reportar url per %1"
 #: alkonlinequoteuploaddialog.ui:20
 #, kde-format
 msgid "Online Quotes"
-msgstr "evalutationes in linea"
+msgstr "Citationes in linea"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, detailsGroupBox)
 #: alkonlinequotedetails.ui:26 alkonlinequotesprofile.ui:116
@@ -361,7 +360,7 @@ msgstr "Formato de Datos:"
 #: alkonlinequotedetails.ui:163 alkonlinequotesprofile.ui:196
 #, kde-format
 msgid "URL to be used to download the quote"
-msgstr "URL que debe esser usate per discargar le evalutation"
+msgstr "URL que debe esser usate per discargar le citation"
 
 #. i18n: ectx: property (whatsThis), widget (KLineEdit, m_editURL)
 #: alkonlinequotedetails.ui:166 alkonlinequotesprofile.ui:199
@@ -375,8 +374,8 @@ msgstr ""
 "Inserta le URL del qual stock cita essera cercate.  <b>%1</b> essera "
 "reimplaciate con le symbolo per le qual le securitate es citate. Per "
 "conversiones de numerario, <b>%2</b> essera reimplaciate con le numerario "
-"(valuta) que es citate e <b>%1</b> con le numerario sur qual le evalutation "
-"es basate."
+"(valuta) que es citate e <b>%1</b> con le numerario sur qual le citation es "
+"basate."
 
 #. i18n: ectx: property (text), item, widget (AlkComboBox, m_editPriceDecimalSeparator)
 #: alkonlinequotedetails.ui:184
@@ -581,14 +580,13 @@ msgstr "Habilita recerca de retro"
 #: alkonlinequoteslist.ui:29 alkonlinequotesprofile.ui:29
 #, kde-format
 msgid "<html><head/><body><p>online price quotes</p></body></html>"
-msgstr ""
-"<html><head/><body><p>evalutationes de precio in  linea</p></body></html>"
+msgstr "<html><head/><body><p>citationes de precio in  linea</p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (AlkPushButton, m_newButton)
 #: alkonlinequoteslist.ui:48
 #, kde-format
 msgid "Create a new source entry for online quotes"
-msgstr "Crea un nove entrata de fonte per evalutationes in linea"
+msgstr "Crea un nove entrata de fonte per citationes in linea"
 
 #. i18n: ectx: property (whatsThis), widget (AlkPushButton, m_newButton)
 #: alkonlinequoteslist.ui:51
@@ -751,7 +749,7 @@ msgstr "Remote"
 #: alkonlinequotesmodel.cpp:23
 #, kde-format
 msgid "Finance::Quote"
-msgstr "Financia::evalutation"
+msgstr "Financia::Citation"
 
 #: alkonlinequotesmodel.cpp:24
 #, kde-format
@@ -759,25 +757,29 @@ msgid "Local"
 msgstr "Local"
 
 #: alkonlinequotesmodel.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Format"
 msgctxt "@title:column Online quotes"
 msgid "Format"
 msgstr "Formato"
 
 #: alkonlinequotesmodel.cpp:116
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name"
 msgctxt "@title:column Online quotes"
 msgid "Name"
 msgstr "Nomine"
 
 #: alkonlinequotesmodel.cpp:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Source"
 msgctxt "@title:column Online quotes"
 msgid "Source"
 msgstr "Fonte"
 
 #: alkonlinequotesmodel.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Reference to"
 msgctxt "@title:column Online quotes"
 msgid "Reference to"
 msgstr "Referentia a "
@@ -786,7 +788,7 @@ msgstr "Referentia a "
 #, kde-format
 msgctxt "@title:column Online quotes"
 msgid "Updateable"
-msgstr "Actualisabile"
+msgstr ""
 
 #: alkonlinequotesource.cpp:437
 #, kde-format
@@ -961,17 +963,17 @@ msgstr "Sempre quando hodie"
 #: alkonlinequoteswidget.cpp:586
 #, kde-format
 msgid "Are you sure to delete this online quote ?"
-msgstr "Tu es secur que tu vole deler iste evalutation in linea?"
+msgstr "Tu es secur que tu vole deler iste citation in linea?"
 
 #: alkonlinequoteswidget.cpp:587
 #, kde-format
 msgid "Delete online quote"
-msgstr "Dele evalutation in linea"
+msgstr "Dele citation in linea"
 
 #: alkonlinequoteswidget.cpp:608
 #, kde-format
 msgid ".copy"
-msgstr ".copy"
+msgstr ".copia"
 
 #: alkonlinequoteswidget.cpp:639
 #, kde-format
@@ -1066,7 +1068,7 @@ msgstr ".reference"
 #: alkonlinequoteswidget.cpp:682 alkonlinequoteswidget.cpp:684
 #, kde-format
 msgid "New Quote Source"
-msgstr "Nove fonte de evalutation"
+msgstr "Nove fonte de citation"
 
 #: alkonlinequoteswidget.cpp:694
 #, kde-format
@@ -1077,7 +1079,7 @@ msgstr "<b>Nove Fonte de Quota</b> ja existe."
 #: alkonlinequoteswidget.cpp:835
 #, kde-format
 msgid "Online Quote HTML Result Window"
-msgstr "Fenestra de exito HTML de evalutation in linea"
+msgstr "Fenestra de exito HTML de citation in linea"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: alkonlinequoteuploaddialog.ui:29
@@ -1188,12 +1190,15 @@ msgstr "Aperi inspector in un nove fenestra"
 msgid "Inspect element"
 msgstr "Inspecta elemento"
 
+#~ msgid "Failed to open downloaded file"
+#~ msgstr "Il falleva a aperir file discargate"
+
 #~ msgctxt "Accepts the entered data and stores it"
 #~ msgid "&Accept"
 #~ msgstr "&Acceptar"
 
 #~ msgid "&Delete"
-#~ msgstr "&Dele"
+#~ msgstr "&Deler"
 
 #~ msgctxt "Check the selected source entry"
 #~ msgid "&Check Source"
@@ -1206,9 +1211,6 @@ msgstr "Inspecta elemento"
 #~ msgctxt "Create a new source entry for online quotes"
 #~ msgid "&New..."
 #~ msgstr "&Nove ..."
-
-#~ msgid "Failed to open downloaded file"
-#~ msgstr "Il falleva a aperir file discargate"
 
 #~ msgid "Regular Expression to extract the symbol from the downloaded data"
 #~ msgstr "Expression Regular per extraher le symbolo ex le datos discargate"

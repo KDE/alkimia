@@ -1,13 +1,13 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the alkimia package.
+# This file is distributed under the same license as the PACKAGE package.
 #
-# SPDX-FileCopyrightText: 2018, 2020, 2022-2026 Stefan Asserhäll <stefan.asserhall@gmail.com>
+# SPDX-FileCopyrightText: 2018, 2020, 2022, 2023, 2025 Stefan Asserhäll <stefan.asserhall@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-09-19 08:39+0200\n"
+"POT-Creation-Date: 2026-12-23 04:28+0000\n"
+"PO-Revision-Date: 2025-05-29 15:46+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
 "Language: sv\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -31,43 +31,43 @@ msgstr "stefan.asserhall@gmail.com"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format string '%1'"
-msgstr "Ogiltig formatsträng '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:42
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format character '%1'"
-msgstr "Ogiltigt formattecken '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:45
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid date '%1'"
-msgstr "Ogiltigt datum '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:48
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid day entry: %1"
-msgstr "Ogiltig daginmatning: %1"
+msgstr ""
 
 #: alkdateformat.cpp:51
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid month entry: %1"
-msgstr "Ogiltig månadsinmatning: %1"
+msgstr ""
 
 #: alkdateformat.cpp:54
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid year entry: %1"
-msgstr "Ogiltig årinmatning: %1"
+msgstr ""
 
 #: alkdateformat.cpp:57
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Length of year (%1) does not match expected length (%2)."
-msgstr "Årets längd (%1) motsvarar inten förväntad längd (%2)."
+msgstr ""
 
 #: alkonlinequote_p.cpp:165
 #, kde-format
@@ -209,7 +209,7 @@ msgstr "Kan inte hitta datum- och kurspar i kursinformation"
 #: alkonlinequote_p.cpp:874
 #, kde-format
 msgid "Json file with invalid content found for '%1'"
-msgstr "Json-fil med ogiltigt innehåll hittades för '%1'"
+msgstr "Json-fil med ogiltigt innehåll hittades för '%1' '%1'"
 
 #: alkonlinequote_p.cpp:885
 #, kde-format
@@ -589,7 +589,7 @@ msgstr "Skapa en ny källa för direktkurser"
 #: alkonlinequoteslist.ui:51
 #, kde-format
 msgid "Use this to create a new entry for online quotes."
-msgstr "Använd det här för att skapa en ny post för direktkurser."
+msgstr "Använd det här för att skapa en ny post för direktkurser.."
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_newButton)
 #: alkonlinequoteslist.ui:54 alkonlinequotesprofile.ui:54
@@ -638,7 +638,7 @@ msgstr "Använd det här för att skapa en dubblett av en post för en direktkä
 #: alkonlinequoteslist.ui:88 alkonlinequotesprofile.ui:74
 #, kde-format
 msgid "Duplicate"
-msgstr "Duplicera"
+msgstr "Dubblett"
 
 #. i18n: ectx: property (toolTip), widget (AlkPushButton, m_addReferenceButton)
 #: alkonlinequoteslist.ui:100
@@ -740,7 +740,7 @@ msgstr "Opublicerad på nätet"
 #: alkonlinequotesmodel.cpp:21
 #, kde-format
 msgid "Remote"
-msgstr "På nätet"
+msgstr "Fjärr"
 
 #: alkonlinequotesmodel.cpp:23
 #, kde-format
@@ -750,28 +750,32 @@ msgstr "Finance::Quote"
 #: alkonlinequotesmodel.cpp:24
 #, kde-format
 msgid "Local"
-msgstr "Lokal"
+msgstr "lokal"
 
 #: alkonlinequotesmodel.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Format"
 msgctxt "@title:column Online quotes"
 msgid "Format"
 msgstr "Format"
 
 #: alkonlinequotesmodel.cpp:116
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name"
 msgctxt "@title:column Online quotes"
 msgid "Name"
 msgstr "Namn"
 
 #: alkonlinequotesmodel.cpp:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Source"
 msgctxt "@title:column Online quotes"
 msgid "Source"
 msgstr "Källa"
 
 #: alkonlinequotesmodel.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Reference to"
 msgctxt "@title:column Online quotes"
 msgid "Reference to"
 msgstr "Referens till"
@@ -780,7 +784,7 @@ msgstr "Referens till"
 #, kde-format
 msgctxt "@title:column Online quotes"
 msgid "Updateable"
-msgstr "Uppdateringsbar"
+msgstr ""
 
 #: alkonlinequotesource.cpp:437
 #, kde-format
@@ -1037,7 +1041,7 @@ msgstr "Standardidentifierare: %1"
 #, kde-format
 msgctxt "@info online quote setting"
 msgid "Remote source: %1"
-msgstr "Nätkälla: %1"
+msgstr "Ta bort källa: %1"
 
 #: alkonlinequoteswidget.cpp:653
 #, kde-format
@@ -1182,6 +1186,9 @@ msgstr "Öppna inspektör i nytt fönster"
 msgid "Inspect element"
 msgstr "Inspektera element"
 
+#~ msgid "Failed to open downloaded file"
+#~ msgstr "Misslyckades öppna nerladdningsfil"
+
 #~ msgctxt "Accepts the entered data and stores it"
 #~ msgid "&Accept"
 #~ msgstr "&Acceptera"
@@ -1200,9 +1207,6 @@ msgstr "Inspektera element"
 #~ msgctxt "Create a new source entry for online quotes"
 #~ msgid "&New..."
 #~ msgstr "&Ny..."
-
-#~ msgid "Failed to open downloaded file"
-#~ msgstr "Misslyckades öppna nerladdningsfil"
 
 #~ msgid "Regular Expression to extract the symbol from the downloaded data"
 #~ msgstr "Reguljärt uttryck för att extrahera symbolen från nerladdad data"

@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-09-21 15:08+0200\n"
-"Last-Translator: Shinjo Park <peremen@gmail.com>\n"
+"POT-Creation-Date: 2026-12-23 04:28+0000\n"
+"PO-Revision-Date: 2025-06-11 00:14+0200\n"
+"Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
@@ -32,43 +32,43 @@ msgstr "kde@peremen.name"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format string '%1'"
-msgstr "잘못된 형식 지정 문자열 '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:42
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format character '%1'"
-msgstr "잘못된 형식 지정 문자 '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:45
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid date '%1'"
-msgstr "잘못된 날짜 '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:48
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid day entry: %1"
-msgstr "잘못된 날짜 항목: %1"
+msgstr ""
 
 #: alkdateformat.cpp:51
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid month entry: %1"
-msgstr "잘못된 월 항목: %1"
+msgstr ""
 
 #: alkdateformat.cpp:54
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid year entry: %1"
-msgstr "잘못된 연도 항목: %1"
+msgstr ""
 
 #: alkdateformat.cpp:57
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Length of year (%1) does not match expected length (%2)."
-msgstr "연도의 길이(%1)가 예상한 길이(%2)와 일치하지 않습니다."
+msgstr ""
 
 #: alkonlinequote_p.cpp:165
 #, kde-format
@@ -738,25 +738,29 @@ msgid "Local"
 msgstr "로컬"
 
 #: alkonlinequotesmodel.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Format"
 msgctxt "@title:column Online quotes"
 msgid "Format"
 msgstr "형식"
 
 #: alkonlinequotesmodel.cpp:116
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name"
 msgctxt "@title:column Online quotes"
 msgid "Name"
 msgstr "이름"
 
 #: alkonlinequotesmodel.cpp:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Source"
 msgctxt "@title:column Online quotes"
 msgid "Source"
 msgstr "원본"
 
 #: alkonlinequotesmodel.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Reference to"
 msgctxt "@title:column Online quotes"
 msgid "Reference to"
 msgstr "다음에 대한 참조"
@@ -765,7 +769,7 @@ msgstr "다음에 대한 참조"
 #, kde-format
 msgctxt "@title:column Online quotes"
 msgid "Updateable"
-msgstr "업데이트 가능"
+msgstr ""
 
 #: alkonlinequotesource.cpp:437
 #, kde-format
@@ -1164,6 +1168,9 @@ msgstr "새 창으로 요소 검사 도구 열기"
 msgid "Inspect element"
 msgstr "요소 검사"
 
+#~ msgid "Failed to open downloaded file"
+#~ msgstr "다운로드한 파일을 열 수 없음"
+
 #~ msgctxt "Accepts the entered data and stores it"
 #~ msgid "&Accept"
 #~ msgstr "수락(&A)"
@@ -1182,9 +1189,6 @@ msgstr "요소 검사"
 #~ msgctxt "Create a new source entry for online quotes"
 #~ msgid "&New..."
 #~ msgstr "새로 만들기(&N)..."
-
-#~ msgid "Failed to open downloaded file"
-#~ msgstr "다운로드한 파일을 열 수 없음"
 
 #~ msgid "Regular Expression to extract the symbol from the downloaded data"
 #~ msgstr "다운로드한 데이터에서 기호를 추출하는 정규 표현식"

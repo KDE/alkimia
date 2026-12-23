@@ -1,13 +1,15 @@
-# Copyright (C) 2024 This file is copyright:
+# Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the alkimia package.
 #
-# SPDX-FileCopyrightText: 2020, 2022, 2023, 2024 Matjaž Jeran <matjaz.jeran@amis.net>
+# SPDX-FileCopyrightText: 2020, 2025 Matjaž Jeran <matjaz.jeran@amis.net>
+# Martin Srebotnjak <miles@filmsi.net>, 2022.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: alkimia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-09-19 07:58+0200\n"
+"POT-Creation-Date: 2026-12-23 04:28+0000\n"
+"PO-Revision-Date: 2025-06-03 13:49+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -16,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.6\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -32,43 +34,43 @@ msgstr "matjaz.jeran@amis.net"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format string '%1'"
-msgstr "Neveljaven niz za oblikovanje '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:42
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format character '%1'"
-msgstr "Neveljaven znak za oblikovanje '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:45
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid date '%1'"
-msgstr "Neveljaven datum '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:48
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid day entry: %1"
-msgstr "Neveljaven vnos dneva: %1"
+msgstr ""
 
 #: alkdateformat.cpp:51
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid month entry: %1"
-msgstr "Neveljaven vnos meseca: %1"
+msgstr ""
 
 #: alkdateformat.cpp:54
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid year entry: %1"
-msgstr "Neveljaven vnos leta: %1"
+msgstr ""
 
 #: alkdateformat.cpp:57
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Length of year (%1) does not match expected length (%2)."
-msgstr "Dolžina leta (%1) se ne ujema s pričakovano dolžino (%2)."
+msgstr ""
 
 #: alkonlinequote_p.cpp:165
 #, kde-format
@@ -78,7 +80,7 @@ msgstr "Vir <placeholder>%1</placeholder> ne obstaja."
 #: alkonlinequote_p.cpp:221
 #, kde-format
 msgid "Cannot resolve input date."
-msgstr "Ni mogoče razrešiti vhodnega datuma."
+msgstr "Datuma vnosa ni mogoče razrešiti."
 
 #: alkonlinequote_p.cpp:243
 #, kde-format
@@ -93,8 +95,7 @@ msgstr "Ni bilo mogoče pridobiti spletnega naslova za %1"
 #: alkonlinequote_p.cpp:285 alkonlinequote_p.cpp:287
 #, kde-format
 msgid "The URL has been redirected; check an update of the online quote URL"
-msgstr ""
-"Spletni naslov je bil preusmerjen; preverite in osvežite sklic na spletu"
+msgstr "URL je bil preusmerjen; preverite posodobitev URL-ja spletne ponudbe"
 
 #: alkonlinequote_p.cpp:311
 #, kde-format
@@ -184,42 +185,42 @@ msgid ""
 "Unable to detect field delimiter in first line (header line) of quote data."
 msgstr ""
 "Ni mogoče zaznati ločila polja v prvi vrstici (vrstici glave) podatkov o "
-"navedbi."
+"ponudbi."
 
 #: alkonlinequote_p.cpp:726
 #, kde-format
 msgid "Unable to find date column '%1' in quote data"
-msgstr "Ni mogoče najti stolpca datuma '%1' v podatkih navedbe"
+msgstr "Ni mogoče najti stolpca z datumom '%1' v podatkih ponudb"
 
 #: alkonlinequote_p.cpp:732
 #, kde-format
 msgid "Unable to find price column '%1' in quote data"
-msgstr "Ni mogoče najti stolpca cene '%1' v podatkih navedbe"
+msgstr "Ni mogoče najti stolpca cene '%1' v podatkih o ponudbi"
 
 #: alkonlinequote_p.cpp:753 alkonlinequote_p.cpp:920
 #, kde-format
 msgid "Unable to convert date '%1' with '%2' in quote data"
-msgstr "Ni mogoče razčleniti datuma '%1' z obliko '%2' v podatkih navedbe"
+msgstr "Ni mogoče pretvoriti datuma '%1' v '%2' v podatkih ponudb"
 
 #: alkonlinequote_p.cpp:788 alkonlinequote_p.cpp:937
 #, kde-format
 msgid "Unable to find date/price pairs in quote data"
-msgstr "Ni mogoče najti parov datum/cena v podatkih o navedbi"
+msgstr "V podatkih o ponudbah ni mogoče najti parov datum/cena"
 
 #: alkonlinequote_p.cpp:874
 #, kde-format
 msgid "Json file with invalid content found for '%1'"
-msgstr "Najdena je bila datoteka Json z neveljavno vsebino za '%1'"
+msgstr "Za '%1' je bila najdena datoteka Json z neveljavno vsebino"
 
 #: alkonlinequote_p.cpp:885
 #, kde-format
 msgid "Unable to find '%1' from date pattern '%2' in quote data"
-msgstr "Ni mogoče najti '%1' iz vzorca datuma '%2' v podatkih navedbe"
+msgstr "V podatkih ponudb ni mogoče najti '%1' iz datumskega vzorca '%2'"
 
 #: alkonlinequote_p.cpp:899
 #, kde-format
 msgid "Unable to find '%1' from price pattern '%2' in quote data"
-msgstr "Ni mogoče najti '%1' iz cenovnega vzorca '%2' v podatkih navedbe"
+msgstr "V podatkih o kotaciji ni mogoče najti '%1' iz cenovnega vzorca '%2'"
 
 #: alkonlinequote_p.cpp:971
 #, kde-format
@@ -229,7 +230,7 @@ msgstr "Ni mogoče posodobiti cene za %1 (prazni podatki navedbe)"
 #: alkonlinequote_p.cpp:991
 #, kde-format
 msgid "Timeout exceeded on fetching url for %1"
-msgstr "Potekel je čas za pridobitev spletnega naslova %1"
+msgstr "Pretečen čas za pridobitev spletnega naslova za %1"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, AlkOnlineQuotesWidget)
 #. i18n: ectx: property (title), widget (QGroupBox, onlineQuotesGroupBox)
@@ -293,7 +294,7 @@ msgstr "Način prenosa sem"
 #: alkonlinequotedetails.ui:52
 #, kde-format
 msgid "Remote source"
-msgstr "Oddaljen vir"
+msgstr "Oddaljeni vir"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, m_editPrice)
 #: alkonlinequotedetails.ui:66 alkonlinequotesprofile.ui:220
@@ -305,7 +306,7 @@ msgstr "Regularni izraz za pridobivanje cene iz prenesenih podatkov"
 #: alkonlinequotedetails.ui:73 alkonlinequotesprofile.ui:206
 #, kde-format
 msgid "Regular Expression to extract the identifier from the downloaded data"
-msgstr "Regularni izraz za pridobivanje določilnika iz prenesenih podatkov"
+msgstr "Regularni izraz za pridobivanje identifikatorja iz prenesenih podatkov"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, m_editDate)
 #. i18n: ectx: property (toolTip), widget (KLineEdit, m_editDateFormat)
@@ -319,7 +320,7 @@ msgstr "Regularni izraz za pridobivanje datuma iz prenesenih podatkov"
 #: alkonlinequotedetails.ui:87 alkonlinequotesprofile.ui:142
 #, kde-format
 msgid "Identifier"
-msgstr "Določilnik"
+msgstr "Identifikator"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: alkonlinequotedetails.ui:97 alkonlinequotesprofile.ui:159
@@ -331,32 +332,32 @@ msgstr "Cena"
 #: alkonlinequotedetails.ui:107
 #, kde-format
 msgid "Default Identifier"
-msgstr "Privzeti določilnik"
+msgstr "Privzeti identifikator"
 
 #. i18n: ectx: property (text), widget (QLabel, m_editIdSelectorLabel)
 #: alkonlinequotedetails.ui:114 alkonlinequotesprofile.ui:152
 #, kde-format
 msgid "Selected by"
-msgstr "Izbrano z"
+msgstr "Izbrano od"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: alkonlinequotedetails.ui:135
 #, kde-format
 msgid "Price decimal separator"
-msgstr "Decimalni ločilnik cene"
+msgstr "Decimalno ločilo za ceno"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, m_editIdSelector)
 #. i18n: ectx: property (toolTip), widget (AlkComboBox, m_editIdSelector)
 #: alkonlinequotedetails.ui:142 alkonlinequotesprofile.ui:213
 #, kde-format
 msgid "How to select the identifier"
-msgstr "Kako izbrati določilnik"
+msgstr "Kako izbrati identifikator"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: alkonlinequotedetails.ui:156
 #, kde-format
 msgid "Data Format"
-msgstr "Format podatkov"
+msgstr "Format datuma"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, m_editURL)
 #: alkonlinequotedetails.ui:163 alkonlinequotesprofile.ui:196
@@ -373,7 +374,7 @@ msgid ""
 "conversions, <b>%2</b> will be replaced with the currency to be quoted and "
 "<b>%1</b> with the currency the quote is based on."
 msgstr ""
-"Vnesite spletni naslov, od koder boste prejeli navedbe delnic. <b>%1</b> bo "
+"Vnesite spletni naslov, od koder boste prejeli kotacije delnic. <b>%1</b> bo "
 "nadomeščen s simbolom za vrednostni papir. Pri valutnih pretvorbah bo <b>%2</"
 "b> nadomeščena z valuto navedbe in <b>%1</b> z valuto, na kateri je ponudba "
 "osnovana."
@@ -383,14 +384,14 @@ msgstr ""
 #, kde-format
 msgctxt "1"
 msgid "Period (.)"
-msgstr "Pika(.)"
+msgstr "Pika (.)"
 
 #. i18n: ectx: property (text), item, widget (AlkComboBox, m_editPriceDecimalSeparator)
 #: alkonlinequotedetails.ui:189
 #, kde-format
 msgctxt "2"
 msgid "Comma (,)"
-msgstr "Vejica(,)"
+msgstr "Vejica (,)"
 
 #. i18n: ectx: property (text), item, widget (AlkComboBox, m_editPriceDecimalSeparator)
 #: alkonlinequotedetails.ui:194
@@ -420,7 +421,8 @@ msgstr "Spletni naslov"
 #: alkonlinequotedetails.ui:243
 #, kde-format
 msgid "An identifier that is known to work for this online quote source"
-msgstr "Določilnik, za katerega je znano, da deluje za ta spletni vir"
+msgstr ""
+"Identifikator, za katerega je znano, da deluje za ta spletni vir ponudb"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4)
 #: alkonlinequotedetails.ui:250 alkonlinequotesprofile.ui:169
@@ -432,7 +434,7 @@ msgstr "Datum"
 #: alkonlinequotedetails.ui:260
 #, kde-format
 msgid "The type of data expected to downloaded and processed."
-msgstr "Vrsta podatkov, za katere se pričakuje, da bodo preneseni in obdelani."
+msgstr "Vrsta podatkov, ki naj bi bili preneseni sem in obdelani."
 
 #. i18n: ectx: property (toolTip), widget (AlkPushButton, m_acceptButton)
 #: alkonlinequotedetails.ui:274
@@ -465,7 +467,7 @@ msgstr "Prekliči"
 #: alkonlinequotedetails.ui:302
 #, kde-format
 msgid "Copies the details as text to the clipboard."
-msgstr "Kopira podrobnosti kot besedilo na odlagališče."
+msgstr "Kopira podrobnosti kot besedilo na odložišče."
 
 #. i18n: ectx: property (whatsThis), widget (AlkPushButton, m_copyButton)
 #: alkonlinequotedetails.ui:305
@@ -474,8 +476,8 @@ msgid ""
 "Use this to copy the details as text to the clipboard to e.g. paste it in an "
 "email."
 msgstr ""
-"Uporabi to za kopiranje podrobnosti kot besedila na odlagališče za npr. "
-"lepljenje v e-poštno sporočilo."
+"S tem kopirajte podrobnosti kot besedilo na odložišče, da jih na primer "
+"prilepite v e-pošto."
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_copyButton)
 #: alkonlinequotedetails.ui:308
@@ -488,7 +490,7 @@ msgstr "Kopiraj"
 #: alkonlinequotedetails.ui:336
 #, kde-format
 msgid "build_key"
-msgstr "build_key"
+msgstr "ključ_izgradnje"
 
 #. i18n: ectx: property (title), widget (QGroupBox, debugGroupBox)
 #: alkonlinequotesdebug.ui:26 alkonlinequotesprofile.ui:352
@@ -520,7 +522,7 @@ msgstr "Preveri vir"
 msgid ""
 "Display the response of a query of the selected source entry in a web browser"
 msgstr ""
-"Prikaži odgovor na poizvedbo izbranega izvornega vnosa v spletnem brskalniku"
+"Prikaži odgovor poizvedbe izbranega izvornega vnosa v spletnem brskalniku"
 
 #. i18n: ectx: property (whatsThis), widget (AlkPushButton, m_showButton)
 #: alkonlinequotesdebug.ui:58
@@ -529,7 +531,7 @@ msgid ""
 "Use this option to display the response to a query from the selected online "
 "source."
 msgstr ""
-"Uporabi to možnost za prikaz odgovora na poizvedbo iz izbranega spletnega "
+"To možnost uporabite za prikaz odgovora na poizvedbo iz izbranega spletnega "
 "vira."
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_showButton)
@@ -566,13 +568,13 @@ msgstr "En simbol"
 #: alkonlinequotesdebug.ui:129
 #, kde-format
 msgid "Return last price state"
-msgstr "Povrni zadnje stanje cene"
+msgstr "Vrni stanje zadnje cene"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_reverseSearchStateCheckBox)
 #: alkonlinequotesdebug.ui:139
 #, kde-format
 msgid "Enable reverse search"
-msgstr "Omogoči vzvratno iskanje"
+msgstr "Omogoči obratno iskanje"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, onlineQuotesGroupBox)
 #: alkonlinequoteslist.ui:29 alkonlinequotesprofile.ui:29
@@ -590,7 +592,7 @@ msgstr "Ustvari nov vnos vira spletne ponudbe"
 #: alkonlinequoteslist.ui:51
 #, kde-format
 msgid "Use this to create a new entry for online quotes."
-msgstr "S tem ustvarite nov vnos spletne ponudbe."
+msgstr "Uporabite to za ustvarjanje novega vnosa za spletne ponudbe."
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_newButton)
 #: alkonlinequoteslist.ui:54 alkonlinequotesprofile.ui:54
@@ -646,7 +648,7 @@ msgid ""
 "Creates a new local online source as reference to a remote online quote "
 "source"
 msgstr ""
-"Ustvari nov lokalni spletni vir kot referenco na oddaljeni spletni vir navedb"
+"Ustvari nov lokalni spletni vir kot sklic na oddaljeni vir spletne kotacije"
 
 #. i18n: ectx: property (whatsThis), widget (AlkPushButton, m_addReferenceButton)
 #: alkonlinequoteslist.ui:103
@@ -656,9 +658,9 @@ msgid ""
 "online quote source. The attributes of the remote online course source are "
 "then used for a price or quote request."
 msgstr ""
-"Uporabite to za ustvarjanje novega lokalnega spletnega vira navedb, ki je "
-"povezan z oddaljenim spletnim virom navedb. Atributi vira oddaljenega "
-"spletnega tečaja se nato uporabijo za zahtevo po ceni ali navedbi."
+"Uporabite to za ustvarjanje novega lokalnega spletnega vira ponudb, ki je "
+"povezan z oddaljenim spletnim virom ponudb. Atributi oddaljenega spletnega "
+"vira tečaja se nato uporabijo za zahtevo po ceni ali ponudbi."
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_addReferenceButton)
 #: alkonlinequoteslist.ui:106
@@ -670,13 +672,13 @@ msgstr "Dodaj referenco"
 #: alkonlinequoteslist.ui:118
 #, kde-format
 msgid "Install online quote source from the KDE Store"
-msgstr "Namesti spletni vir ponudb iz skladišča KDE"
+msgstr "Namesti spletni vir ponudb iz trgovine KDE"
 
 #. i18n: ectx: property (whatsThis), widget (AlkPushButton, m_installButton)
 #: alkonlinequoteslist.ui:121
 #, kde-format
 msgid "Use this to install an online quote source from the KDE Store."
-msgstr "Uporabi to za namestitev spletnega vira ponudb iz sladišča KDE."
+msgstr "Uporabite to za namestitev spletnega vira ponudb iz trgovine KDE."
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_installButton)
 #: alkonlinequoteslist.ui:124 alkonlinequotesprofile.ui:85
@@ -688,20 +690,20 @@ msgstr "Namesti"
 #: alkonlinequoteslist.ui:136
 #, kde-format
 msgid "Upload modified remote online quote source to the KDE Store"
-msgstr "Prenesi spremenjen vir oddaljenih spletnih ponudb v skladišče KDE"
+msgstr "Prenesi tja spremenjen oddaljeni spletni vir ponudb v trgovino KDE"
 
 #. i18n: ectx: property (whatsThis), widget (AlkPushButton, m_uploadButton)
 #: alkonlinequoteslist.ui:139
 #, kde-format
 msgid "Use this to upload a modified online quote source to the KDE Store."
 msgstr ""
-"Uporabi to za prenos spremenjenega spletnega vira ponudbe v skladišče KDE."
+"Uporabi to za prenos spremenjenega spletnega vira ponudb v trgovino KDE."
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_uploadButton)
 #: alkonlinequoteslist.ui:142
 #, kde-format
 msgid "Upload"
-msgstr "Prenesi"
+msgstr "Prenesi tja"
 
 #. i18n: ectx: property (toolTip), widget (AlkPushButton, m_resetButton)
 #: alkonlinequoteslist.ui:154
@@ -727,7 +729,7 @@ msgstr ""
 #: alkonlinequoteslist.ui:160
 #, kde-format
 msgid "Reset"
-msgstr "Ponovno nastavi"
+msgstr "Ponastavi"
 
 #: alkonlinequotesmodel.cpp:19
 #, kde-format
@@ -737,7 +739,7 @@ msgstr "Oddaljeno neobjavljeno"
 #: alkonlinequotesmodel.cpp:21
 #, kde-format
 msgid "Remote"
-msgstr "Oddaljen"
+msgstr "Oddaljeno"
 
 #: alkonlinequotesmodel.cpp:23
 #, kde-format
@@ -747,28 +749,32 @@ msgstr "Finance::Quote"
 #: alkonlinequotesmodel.cpp:24
 #, kde-format
 msgid "Local"
-msgstr "Lokalni"
+msgstr "Lokalno"
 
 #: alkonlinequotesmodel.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Format"
 msgctxt "@title:column Online quotes"
 msgid "Format"
 msgstr "Format"
 
 #: alkonlinequotesmodel.cpp:116
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name"
 msgctxt "@title:column Online quotes"
 msgid "Name"
 msgstr "Ime"
 
 #: alkonlinequotesmodel.cpp:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Source"
 msgctxt "@title:column Online quotes"
 msgid "Source"
 msgstr "Vir"
 
 #: alkonlinequotesmodel.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Reference to"
 msgctxt "@title:column Online quotes"
 msgid "Reference to"
 msgstr "Referenca na"
@@ -777,7 +783,7 @@ msgstr "Referenca na"
 #, kde-format
 msgctxt "@title:column Online quotes"
 msgid "Updateable"
-msgstr "Možno posodabljati"
+msgstr ""
 
 #: alkonlinequotesource.cpp:437
 #, kde-format
@@ -935,7 +941,7 @@ msgstr "Javascript"
 #, kde-format
 msgctxt "@item:inlistbox Stock"
 msgid "Off"
-msgstr "Izklop"
+msgstr "Izklopljeno"
 
 #: alkonlinequoteswidget.cpp:295
 #, kde-format
@@ -947,7 +953,7 @@ msgstr "Vedno"
 #, kde-format
 msgctxt "@item:inlistbox Stock"
 msgid "Always when today"
-msgstr "Vedno kadar danes"
+msgstr "Danes vedno"
 
 #: alkonlinequoteswidget.cpp:586
 #, kde-format
@@ -968,7 +974,7 @@ msgstr ".kopiraj"
 #, kde-format
 msgctxt "@title %1 is version info"
 msgid "Online quote settings generated with Alkimia %1"
-msgstr "Nastavitve spletne navedbe generirane z Alikimio %1"
+msgstr "Nastavitve spletnih ponudb, ustvarjene z Alkimia %1"
 
 #: alkonlinequoteswidget.cpp:642
 #, kde-format
@@ -986,19 +992,19 @@ msgstr "Način prenosa sem: %1"
 #, kde-format
 msgctxt "@info online quote setting"
 msgid "Data format: %1"
-msgstr "Format podatkov: %1"
+msgstr "Format datuma: %1"
 
 #: alkonlinequoteswidget.cpp:645
 #, kde-format
 msgctxt "@info online quote setting"
 msgid "Identifier: %1"
-msgstr "Določilnik: %1"
+msgstr "Identifikator: %1"
 
 #: alkonlinequoteswidget.cpp:646
 #, kde-format
 msgctxt "@info online quote setting"
 msgid "Select by: %1"
-msgstr "Izbrano z: %1"
+msgstr "Izberi po: %1"
 
 #: alkonlinequoteswidget.cpp:647
 #, kde-format
@@ -1010,7 +1016,7 @@ msgstr "Cena: %1"
 #, kde-format
 msgctxt "@info online quote setting"
 msgid "Price decimal separator: %1"
-msgstr "Decimalni ločilnik cene: %1"
+msgstr "Decimalno ločilo cene: %1"
 
 #: alkonlinequoteswidget.cpp:649
 #, kde-format
@@ -1028,7 +1034,7 @@ msgstr "Format datuma: %1"
 #, kde-format
 msgctxt "@info online quote setting"
 msgid "Default identifier: %1"
-msgstr "Privzeti določilnik: %1"
+msgstr "Privzeti identifikator: %1"
 
 #: alkonlinequoteswidget.cpp:652
 #, kde-format
@@ -1046,7 +1052,7 @@ msgstr "preverjeno"
 #, kde-format
 msgctxt "@item:intext checkbox setting"
 msgid "not checked"
-msgstr "nepreverjeno"
+msgstr "ni preverjeno"
 
 #: alkonlinequoteswidget.cpp:666
 #, kde-format
@@ -1063,7 +1069,7 @@ msgstr "Vir nove spletne navedbe"
 #, kde-format
 msgctxt "@info Detail that only one new entry can exist at any time"
 msgid "<b>New Quote Source</b> already exists."
-msgstr "<b>Novi vir navedb</b> že obstaja."
+msgstr "<b>Nov vir ponudb</b> že obstaja."
 
 #: alkonlinequoteswidget.cpp:835
 #, kde-format
@@ -1074,13 +1080,13 @@ msgstr "Okno rezultatov spletnih navedb v HTML"
 #: alkonlinequoteuploaddialog.ui:29
 #, kde-format
 msgid "Upload online quote"
-msgstr "Prenesi spletno navedbo tja"
+msgstr "Prenesi tja spletno navedbo"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: alkonlinequoteuploaddialog.ui:38
 #, kde-format
 msgid "Version to create:"
-msgstr "Različica za kreiranje:"
+msgstr "Različica za ustvarjanje:"
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_copyToClipboardButton)
 #: alkonlinequoteuploaddialog.ui:61
@@ -1093,13 +1099,13 @@ msgstr "Kopiraj pot na odložišče"
 #: alkonlinequoteuploaddialog.ui:72 alkonlinequoteuploaddialog.ui:256
 #, kde-format
 msgid "TextLabel"
-msgstr "BesedilnaOznaka"
+msgstr "TextLabel"
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_enterStoreButtonAndClose)
 #: alkonlinequoteuploaddialog.ui:88
 #, kde-format
 msgid "Enter store and close dialog"
-msgstr "Vnesite skladišče in zapri dialog"
+msgstr "Vstopi v trgovino in zapri pogovorno okno"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: alkonlinequoteuploaddialog.ui:99
@@ -1111,7 +1117,7 @@ msgstr "Vir spletne navedbe:"
 #: alkonlinequoteuploaddialog.ui:109
 #, kde-format
 msgid "Close dialog"
-msgstr "Zapri dialog"
+msgstr "Zapri pogovorno okno"
 
 #. i18n: ectx: property (text), widget (QLabel, label_0)
 #: alkonlinequoteuploaddialog.ui:123
@@ -1121,7 +1127,7 @@ msgid ""
 "you can then upload to the online store used by alkimia to share with other "
 "users."
 msgstr ""
-"To pogovorno okno vam omogoča, da ustvarite paket za spletni vir navedb, ki "
+"To pogovorno okno vam omogoča, da ustvarite paket za spletni vir ponudb, ki "
 "ga lahko nato naložite v spletno trgovino, ki jo uporablja alkimia, da ga "
 "delite z drugimi uporabniki."
 
@@ -1129,7 +1135,7 @@ msgstr ""
 #: alkonlinequoteuploaddialog.ui:133
 #, kde-format
 msgid "Failed to create package at:"
-msgstr "Paketa ni bilo mogoče ustvariti na:"
+msgstr "Neuspelo kreiranje paketa na:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_1)
 #: alkonlinequoteuploaddialog.ui:153
@@ -1140,15 +1146,15 @@ msgid ""
 "paste the copied url into the corresponding package (see the <b>files</b> "
 "tab)."
 msgstr ""
-"Za prenos ustvarjenega paketa v spletno trgovino kopirajte pot do ustvarjene "
-"datoteke v odložišče, se prijavite v spodaj omenjeno trgovino in prilepite "
-"kopirani url v ustrezen paket (glejte zavihek <b>datoteke</b>) ."
+"Če želite naložiti ustvarjeni paket v spletno trgovino, kopirajte pot do "
+"ustvarjene datoteke na odložišče, se prijavite v spodaj navedeno trgovino in "
+"prilepite kopirani URL v ustrezni paket (glejte zavihek <b>datoteke</b>)."
 
 #. i18n: ectx: property (toolTip), widget (AlkPushButton, m_createButton)
 #: alkonlinequoteuploaddialog.ui:183
 #, kde-format
 msgid "Create package for uploading"
-msgstr "Ustvari paket za prenos"
+msgstr "Ustvari paket za prenos tja"
 
 #. i18n: ectx: property (text), widget (AlkPushButton, m_createButton)
 #: alkonlinequoteuploaddialog.ui:186
@@ -1160,7 +1166,7 @@ msgstr "Ustvari paket"
 #: alkonlinequoteuploaddialog.ui:197
 #, kde-format
 msgid "Package has been created at:"
-msgstr "Paket je bil ustvarjen ob:"
+msgstr "Paket je bil ustvarjen na:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: alkonlinequoteuploaddialog.ui:210
@@ -1171,12 +1177,15 @@ msgstr "URL za urejanje paketa:"
 #: alkwebview.cpp:198
 #, kde-format
 msgid "Open inspector in new window"
-msgstr "Odpri pregledovalnika v novem oknu"
+msgstr "Odpri inšpektorja v novem oknu"
 
 #: alkwebview.cpp:211
 #, kde-format
 msgid "Inspect element"
 msgstr "Preglej element"
+
+#~ msgid "Failed to open downloaded file"
+#~ msgstr "Naložene datoteke ni bilo mogoče odpreti"
 
 #~ msgctxt "Accepts the entered data and stores it"
 #~ msgid "&Accept"
@@ -1196,9 +1205,6 @@ msgstr "Preglej element"
 #~ msgctxt "Create a new source entry for online quotes"
 #~ msgid "&New..."
 #~ msgstr "Nov..."
-
-#~ msgid "Failed to open downloaded file"
-#~ msgstr "Naložene datoteke ni bilo mogoče odpreti"
 
 #~ msgid "Regular Expression to extract the symbol from the downloaded data"
 #~ msgstr "Regularni izraz za pridobivanje simbola iz prenesenih podatkov"

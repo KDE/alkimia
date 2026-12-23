@@ -1,22 +1,21 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the alkimia package.
 #
-# SPDX-FileCopyrightText: 2025-2026 Yaron Shahrabani <sh.yaron@gmail.com>
+# SPDX-FileCopyrightText: 2025 Yaron Shahrabani <sh.yaron@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: alkimia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-09-21 23:07+0300\n"
+"POT-Creation-Date: 2026-12-23 04:28+0000\n"
+"PO-Revision-Date: 2025-11-10 14:29+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
-"n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.0\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -32,43 +31,43 @@ msgstr "kde-l10n-he@kde.org"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format string '%1'"
-msgstr "מחרוזת התבנית ‚%1’ שגויה"
+msgstr ""
 
 #: alkdateformat.cpp:42
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format character '%1'"
-msgstr "תו התבנית ‚%1’ שגוי"
+msgstr ""
 
 #: alkdateformat.cpp:45
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid date '%1'"
-msgstr "התאריך ‚%1’ שגוי"
+msgstr ""
 
 #: alkdateformat.cpp:48
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid day entry: %1"
-msgstr "רשומת היום שגויה: %1"
+msgstr ""
 
 #: alkdateformat.cpp:51
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid month entry: %1"
-msgstr "רשומת החודש שגויה: %1"
+msgstr ""
 
 #: alkdateformat.cpp:54
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid year entry: %1"
-msgstr "רשומת השנה שגויה: %1"
+msgstr ""
 
 #: alkdateformat.cpp:57
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Length of year (%1) does not match expected length (%2)."
-msgstr "אורך השנה (%1) לא תואם לאורך המצופה (%2)."
+msgstr ""
 
 #: alkonlinequote_p.cpp:165
 #, kde-format
@@ -160,7 +159,7 @@ msgstr "נעשה שימוש בתאריך הנוכחי עבור ‚%1’"
 #: alkonlinequote_p.cpp:522
 #, kde-format
 msgid "Parsing date is disabled for '%1'"
-msgstr "תאריך הפיענוח מושבת עבור ‚%1’"
+msgstr "תאריך הפענוח מושבת עבור ‚%1’"
 
 #: alkonlinequote_p.cpp:525
 #, kde-format
@@ -742,25 +741,29 @@ msgid "Local"
 msgstr "מקומי"
 
 #: alkonlinequotesmodel.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Format"
 msgctxt "@title:column Online quotes"
 msgid "Format"
 msgstr "תבנית"
 
 #: alkonlinequotesmodel.cpp:116
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name"
 msgctxt "@title:column Online quotes"
 msgid "Name"
 msgstr "שם"
 
 #: alkonlinequotesmodel.cpp:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Source"
 msgctxt "@title:column Online quotes"
 msgid "Source"
 msgstr "מקור"
 
 #: alkonlinequotesmodel.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Reference to"
 msgctxt "@title:column Online quotes"
 msgid "Reference to"
 msgstr "הפניה אל"
@@ -769,7 +772,7 @@ msgstr "הפניה אל"
 #, kde-format
 msgctxt "@title:column Online quotes"
 msgid "Updateable"
-msgstr "זמין לעדכון"
+msgstr ""
 
 #: alkonlinequotesource.cpp:437
 #, kde-format
@@ -826,7 +829,7 @@ msgid ""
 "</p>"
 msgstr ""
 "<p>לעיבוד פשוט יותר של הנתונים שהוחזרו על ידי המקור המקוון, KMyMoney בדרך "
-"כלל מפשט את החלקים שאינם בשימוש לפני הפיענוח עם ביטויים רגולריים. אם התאמת "
+"כלל מפשט את החלקים שאינם בשימוש לפני הפענוח עם ביטויים רגולריים. אם התאמת "
 "השדות מסתמך על הפריטים האלה, אז יש להשתמש באפשרות הזאת כדי לכבות את ההפשטה.</"
 "p>\n"
 "\n"

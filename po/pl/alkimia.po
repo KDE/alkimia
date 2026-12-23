@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alkimia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2025-09-27 08:39+0200\n"
+"POT-Creation-Date: 2026-12-23 04:28+0000\n"
+"PO-Revision-Date: 2025-03-15 10:04+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -32,43 +32,43 @@ msgstr "lukasz.wojnilowicz@gmail.com"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format string '%1'"
-msgstr "Nieprawidłowe formatowanie ciągu '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:42
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format character '%1'"
-msgstr "Nieprawidłowe formatowanie znaku '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:45
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid date '%1'"
-msgstr "Nieprawidłowa data '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:48
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid day entry: %1"
-msgstr "Nieprawidłowy wpis dnia: %1"
+msgstr ""
 
 #: alkdateformat.cpp:51
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid month entry: %1"
-msgstr "Nieprawidłowy wpis miesiąca: %1"
+msgstr ""
 
 #: alkdateformat.cpp:54
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid year entry: %1"
-msgstr "Nieprawidłowy wpis roku: %1"
+msgstr ""
 
 #: alkdateformat.cpp:57
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Length of year (%1) does not match expected length (%2)."
-msgstr "Długość roku (%1) nie zgadza się z oczekiwaną długości (%2)."
+msgstr ""
 
 #: alkonlinequote_p.cpp:165
 #, kde-format
@@ -1182,6 +1182,9 @@ msgstr "Otwórz sprawdzanie w nowym oknie"
 msgid "Inspect element"
 msgstr "Sprawdź rzecz"
 
+#~ msgid "Failed to open downloaded file"
+#~ msgstr "Nie można otworzyć pobranego pliku"
+
 #~ msgctxt "Accepts the entered data and stores it"
 #~ msgid "&Accept"
 #~ msgstr "Z&atwierdź"
@@ -1201,8 +1204,5 @@ msgstr "Sprawdź rzecz"
 #~ msgid "&New..."
 #~ msgstr "&Nowe..."
 
-#~ msgid "Failed to open downloaded file"
-#~ msgstr "Nie można otworzyć pobranego pliku"
-
 #~ msgid "Regular Expression to extract the symbol from the downloaded data"
-#~ msgstr "Wyrażenie regularne do wydobycia symbolu ze ściągniętych danych"
+#~ msgstr "Wyrażenie regularne do wydobycia symbolu z pobranych danych"

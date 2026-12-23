@@ -1,26 +1,26 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the alkimia package.
+# This file is distributed under the same license as the PACKAGE package.
 #
-# SPDX-FileCopyrightText: 2018, 2020, 2022-2026 Freek de Kruijf <freekdekruijf@kde.nl>
+# SPDX-FileCopyrightText: 2018, 2020, 2022, 2023, 2025 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-09-19 11:39+0200\n"
+"POT-Creation-Date: 2026-12-23 04:28+0000\n"
+"PO-Revision-Date: 2025-05-23 11:57+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
-"Language-Team: \n"
+"Language-Team: Dutch <kde-i18n-nl@kde.org>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Freek de Kruijf - 2024 t/m 2025"
+msgstr "Freek de Kruijf -2025"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -31,43 +31,43 @@ msgstr "freekdekruijf@kde.nl"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format string '%1'"
-msgstr "Ongeldige tekenreeks '%1' in formattering"
+msgstr ""
 
 #: alkdateformat.cpp:42
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format character '%1'"
-msgstr "Ongeldig teken '%1' in formattering"
+msgstr ""
 
 #: alkdateformat.cpp:45
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid date '%1'"
-msgstr "Ongeldige datum '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:48
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid day entry: %1"
-msgstr "Ongeldig dag-item: %1"
+msgstr ""
 
 #: alkdateformat.cpp:51
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid month entry: %1"
-msgstr "Ongeldig maand-item: %1"
+msgstr ""
 
 #: alkdateformat.cpp:54
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid year entry: %1"
-msgstr "Ongeldig jaar-item: %1"
+msgstr ""
 
 #: alkdateformat.cpp:57
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Length of year (%1) does not match expected length (%2)."
-msgstr "Lengte van jaar (%1) komt niet overeen met verwachte lengte (%2)."
+msgstr ""
 
 #: alkonlinequote_p.cpp:165
 #, kde-format
@@ -77,7 +77,7 @@ msgstr "Bron <placeholder>%1</placeholder> bestaat niet."
 #: alkonlinequote_p.cpp:221
 #, kde-format
 msgid "Cannot resolve input date."
-msgstr "Kan invoerdatum niet oplossen."
+msgstr "Kan invoerdatum niet herkennen."
 
 #: alkonlinequote_p.cpp:243
 #, kde-format
@@ -360,7 +360,7 @@ msgstr "Hoe de identifier te kiezen"
 #: alkonlinequotedetails.ui:156
 #, kde-format
 msgid "Data Format"
-msgstr "Datumformaat"
+msgstr "Gegevensopmaak"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, m_editURL)
 #: alkonlinequotedetails.ui:163 alkonlinequotesprofile.ui:196
@@ -388,7 +388,7 @@ msgstr ""
 #, kde-format
 msgctxt "1"
 msgid "Period (.)"
-msgstr "Punt (.)"
+msgstr "Periode (.)"
 
 #. i18n: ectx: property (text), item, widget (AlkComboBox, m_editPriceDecimalSeparator)
 #: alkonlinequotedetails.ui:189
@@ -401,7 +401,7 @@ msgstr "Komma (,)"
 #: alkonlinequotedetails.ui:194
 #, kde-format
 msgid "Legacy"
-msgstr "Ouderwets"
+msgstr "Legacy"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: alkonlinequotedetails.ui:209 alkonlinequotesprofile.ui:189
@@ -738,7 +738,7 @@ msgstr ""
 #: alkonlinequoteslist.ui:160
 #, kde-format
 msgid "Reset"
-msgstr "Reset"
+msgstr "Resetten"
 
 #: alkonlinequotesmodel.cpp:19
 #, kde-format
@@ -761,25 +761,29 @@ msgid "Local"
 msgstr "Lokaal"
 
 #: alkonlinequotesmodel.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Format"
 msgctxt "@title:column Online quotes"
 msgid "Format"
-msgstr "Formaat"
+msgstr "Opmaak"
 
 #: alkonlinequotesmodel.cpp:116
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name"
 msgctxt "@title:column Online quotes"
 msgid "Name"
 msgstr "Naam"
 
 #: alkonlinequotesmodel.cpp:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Source"
 msgctxt "@title:column Online quotes"
 msgid "Source"
 msgstr "Bron"
 
 #: alkonlinequotesmodel.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Reference to"
 msgctxt "@title:column Online quotes"
 msgid "Reference to"
 msgstr "Referentie naar"
@@ -788,7 +792,7 @@ msgstr "Referentie naar"
 #, kde-format
 msgctxt "@title:column Online quotes"
 msgid "Updateable"
-msgstr "Bij te werken"
+msgstr ""
 
 #: alkonlinequotesource.cpp:437
 #, kde-format
@@ -1190,6 +1194,9 @@ msgstr "Inspecteur in nieuw venster openen"
 msgid "Inspect element"
 msgstr "Element inspecteren"
 
+#~ msgid "Failed to open downloaded file"
+#~ msgstr "Openen van gedownload bestand is mislukt"
+
 #~ msgctxt "Accepts the entered data and stores it"
 #~ msgid "&Accept"
 #~ msgstr "&Accepteren"
@@ -1208,9 +1215,6 @@ msgstr "Element inspecteren"
 #~ msgctxt "Create a new source entry for online quotes"
 #~ msgid "&New..."
 #~ msgstr "&Nieuw..."
-
-#~ msgid "Failed to open downloaded file"
-#~ msgstr "Openen van gedownload bestand is mislukt"
 
 #~ msgid "Regular Expression to extract the symbol from the downloaded data"
 #~ msgstr ""

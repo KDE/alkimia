@@ -1,13 +1,13 @@
 # Copyright (C) YEAR This file is copyright:
 # This file is distributed under the same license as the alkimia package.
 #
-# Alexander Yavorsky <kekcuha@gmail.com>, 2021.
+# Alexander Yavorsky <kekcuha@gmail.com>, 2020, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: alkimia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2021-01-16 14:50+0300\n"
+"POT-Creation-Date: 2025-11-17 16:18+0000\n"
+"PO-Revision-Date: 2026-12-14 07:59+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 20.12.1\n"
+"X-Generator: Lokalize 21.08.3\n"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, ConfigWidget)
 #: configwidget.ui:14
@@ -40,7 +40,7 @@ msgstr "Интервал (мин)"
 #: configwidget.ui:42
 #, kde-format
 msgid "Online Quote"
-msgstr "Онлайн котировки"
+msgstr "Онлайн-котировки"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: configwidget.ui:65

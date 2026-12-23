@@ -1,19 +1,19 @@
 # translation of alkimia.po to Slovak
-# SPDX-FileCopyrightText: 2018, 2022, 2023 Roman Paholik <wizzardsk@gmail.com>
+# SPDX-FileCopyrightText: 2019, 2021, 2026 Roman Paholík <wizzardsk@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: alkimia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2023-12-04 09:37+0100\n"
-"Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
+"POT-Creation-Date: 2026-12-23 04:28+0000\n"
+"PO-Revision-Date: 2026-04-01 18:57+0200\n"
+"Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
 "Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Lokalize 25.12.3\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -29,43 +29,43 @@ msgstr "wizzardsk@gmail.com"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format string '%1'"
-msgstr "Neplatný formátovací reťazec '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:42
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format character '%1'"
-msgstr "Neplatný formátovací znak '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:45
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid date '%1'"
-msgstr "Neplatný dátum '%1'"
+msgstr ""
 
 #: alkdateformat.cpp:48
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid day entry: %1"
-msgstr "Neplatná položka dňa: %1"
+msgstr ""
 
 #: alkdateformat.cpp:51
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid month entry: %1"
-msgstr "Neplatná položka mesiaca: %1"
+msgstr ""
 
 #: alkdateformat.cpp:54
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid year entry: %1"
-msgstr "Neplatná položka roka: %1"
+msgstr ""
 
 #: alkdateformat.cpp:57
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Length of year (%1) does not match expected length (%2)."
-msgstr "Dĺžka roka (%1) nezodpovedá očakávanej dĺžke (%2)."
+msgstr ""
 
 #: alkonlinequote_p.cpp:165
 #, kde-format
@@ -242,7 +242,7 @@ msgstr "Prekročený časový limit pri získavaní URL pre %1"
 #: alkonlinequoteuploaddialog.ui:20
 #, kde-format
 msgid "Online Quotes"
-msgstr "Úvodzovky"
+msgstr "Online ponuky"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, detailsGroupBox)
 #: alkonlinequotedetails.ui:26 alkonlinequotesprofile.ui:116
@@ -351,7 +351,7 @@ msgstr "Ako vybrať identifikátor"
 #: alkonlinequotedetails.ui:156
 #, kde-format
 msgid "Data Format"
-msgstr "Dátový formát"
+msgstr "Formát dátumu"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, m_editURL)
 #: alkonlinequotedetails.ui:163 alkonlinequotesprofile.ui:196
@@ -391,7 +391,7 @@ msgstr "Čiarka (,)"
 #: alkonlinequotedetails.ui:194
 #, kde-format
 msgid "Legacy"
-msgstr "Staršie"
+msgstr "Staré"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: alkonlinequotedetails.ui:209 alkonlinequotesprofile.ui:189
@@ -693,7 +693,7 @@ msgstr ""
 #: alkonlinequoteslist.ui:142
 #, kde-format
 msgid "Upload"
-msgstr "Nahrať"
+msgstr "Odoslať"
 
 #. i18n: ectx: property (toolTip), widget (AlkPushButton, m_resetButton)
 #: alkonlinequoteslist.ui:154
@@ -718,7 +718,7 @@ msgstr ""
 #: alkonlinequoteslist.ui:160
 #, kde-format
 msgid "Reset"
-msgstr "Reštart"
+msgstr "Obnoviť"
 
 #: alkonlinequotesmodel.cpp:19
 #, kde-format
@@ -738,28 +738,32 @@ msgstr "Finance::Quote"
 #: alkonlinequotesmodel.cpp:24
 #, kde-format
 msgid "Local"
-msgstr "Lokálne"
+msgstr "lokálne"
 
 #: alkonlinequotesmodel.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Format"
 msgctxt "@title:column Online quotes"
 msgid "Format"
-msgstr "Formát"
+msgstr "Formát dátumu"
 
 #: alkonlinequotesmodel.cpp:116
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name"
 msgctxt "@title:column Online quotes"
 msgid "Name"
 msgstr "Názov"
 
 #: alkonlinequotesmodel.cpp:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Source"
 msgctxt "@title:column Online quotes"
 msgid "Source"
 msgstr "Zdroj"
 
 #: alkonlinequotesmodel.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Reference to"
 msgctxt "@title:column Online quotes"
 msgid "Reference to"
 msgstr "Referencia na"
@@ -768,7 +772,7 @@ msgstr "Referencia na"
 #, kde-format
 msgctxt "@title:column Online quotes"
 msgid "Updateable"
-msgstr "Aktualizovateľné"
+msgstr ""
 
 #: alkonlinequotesource.cpp:437
 #, kde-format
@@ -1169,12 +1173,15 @@ msgstr "Otvoriť inšpektor v novom okne"
 msgid "Inspect element"
 msgstr "Preskúmať prvok"
 
+#~ msgid "Failed to open downloaded file"
+#~ msgstr "Zlyhalo otvorenie stiahnutého súboru"
+
 #~ msgctxt "Accepts the entered data and stores it"
 #~ msgid "&Accept"
 #~ msgstr "&Akceptovať"
 
 #~ msgid "&Delete"
-#~ msgstr "Vymazať"
+#~ msgstr "O&dstrániť"
 
 #~ msgctxt "Show the selected source entry in a web browser"
 #~ msgid "&Show page"
@@ -1183,9 +1190,6 @@ msgstr "Preskúmať prvok"
 #~ msgctxt "Create a new source entry for online quotes"
 #~ msgid "&New..."
 #~ msgstr "&Nový..."
-
-#~ msgid "Failed to open downloaded file"
-#~ msgstr "Zlyhalo otvorenie stiahnutého súboru"
 
 #~ msgid "Regular Expression to extract the symbol from the downloaded data"
 #~ msgstr "Regulárny výraz na extrahovanie symbolu zo stiahnutých dát"
