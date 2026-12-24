@@ -15,8 +15,8 @@ msgstr ""
 "Project-Id-Version: kmymoney\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-09-22 21:55+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-12-23 07:49+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -43,7 +43,7 @@ msgstr "Ваши адреса электронной почты"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid format string '%1'"
-msgstr "Недопустимый формат строки «%1»"
+msgstr "Недопустимая строка формата «%1»"
 
 #: alkdateformat.cpp:42
 #, kde-format
@@ -61,19 +61,19 @@ msgstr "Недопустимая дата «%1»"
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid day entry: %1"
-msgstr "Недопустимая запись дня: %1"
+msgstr "Недопустимое значение дня: %1"
 
 #: alkdateformat.cpp:51
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid month entry: %1"
-msgstr "Недопустимый ввод месяца: «%1»"
+msgstr "Недопустимое значение месяца: %1"
 
 #: alkdateformat.cpp:54
 #, kde-format
 msgctxt "@info AlkDateFormat info"
 msgid "Invalid year entry: %1"
-msgstr "Недопустимый ввод года: %1"
+msgstr "Недопустимое значение года: %1"
 
 #: alkdateformat.cpp:57
 #, kde-format
