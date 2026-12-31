@@ -1,0 +1,87 @@
+# Latvian translation for alkimia.
+# This file is distributed under the same license as the alkimia package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: alkimia\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: main.cpp:60
+#, kde-format
+msgid "&About %1"
+msgstr "&Par „%1“"
+
+#: mainwindow.cpp:90
+#, kde-format
+msgid "Profiles"
+msgstr "Profili"
+
+#: mainwindow.cpp:95
+#, kde-format
+msgid "Profile details"
+msgstr "Profila sīkāka informācija"
+
+#: mainwindow.cpp:100
+#, kde-format
+msgid "Online quotes"
+msgstr "Tiešsaistes kotācijas"
+
+#: mainwindow.cpp:105
+#, kde-format
+msgid "Debug"
+msgstr "Atkļūdošana"
+
+#: mainwindow.cpp:110
+#, kde-format
+msgid "Quote details"
+msgstr "Kotācijas sīkāka informācija"
+
+#: mainwindow.cpp:119
+#, kde-format
+msgid "Browser"
+msgstr "Pārlūks"
+
+#: mainwindow.cpp:174
+#, kde-format
+msgid "Update for '%1' available in profile '%2'"
+msgstr "Profilā „%2“ pieejams „%1“ atjauninājums"
+
+#. i18n: ectx: property (windowTitle), widget (QMainWindow, MainWindow)
+#: mainwindow.ui:14
+#, kde-format
+msgid "Online Quotes Editor"
+msgstr "Tiešsaistes kotāciju redaktors"
+
+#. i18n: ectx: property (title), widget (QMenu, menuFile)
+#: mainwindow.ui:30
+#, kde-format
+msgid "File"
+msgstr "Datne"
+
+#. i18n: ectx: property (text), widget (QStatusBar, statusBar)
+#: mainwindow.ui:42
+#, kde-format
+msgid "Quit"
+msgstr "Iziet"
